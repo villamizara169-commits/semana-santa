@@ -1,0 +1,125 @@
+1. Estadísticas de Notas
+
+Código: Utiliza una función que recibe una lista de números.
+
+Funciones usadas:
+
+sum(): Suma todos los valores de la lista para calcular el promedio.
+
+len(): Cuenta cuántos elementos hay en la lista.
+
+max() y min(): Encuentran la nota más alta y la más baja.
+
+
+Para qué sirve: Sirve para procesar conjuntos de datos numéricos y obtener métricas rápidas sin hacer cálculos manuales.
+
+2. Estudiantes Aprobados
+
+Código: Recorre una lista de tuplas con formato (nombre, nota).
+
+Funciones/Lógica:
+
+for nombre, nota in lista: Usa "desempaquetado" para separar el nombre del valor numérico.
+
+if nota >= 3.0: Filtra los datos según una condición lógica.
+
+
+Para qué sirve: Es ideal para manejar registros que no deben separarse (como un alumno y su calificación) y generar reportes específicos.
+
+3. Agenda de Contactos
+
+Código: Implementa una agenda usando un diccionario.
+
+Funciones/Lógica:
+
+diccionario[nombre] = tel: Agrega o actualiza información.
+
+.get(): Busca un nombre de forma segura (si no existe, no da error).
+
+del: Elimina un contacto del sistema.
+
+
+Para qué sirve: Para organizar información mediante "llaves" únicas, permitiendo búsquedas instantáneas por nombre.
+
+4. Gestión de Inventario
+
+Código: Maneja un diccionario de diccionarios donde cada producto tiene precio y cantidad.
+
+Funciones/Lógica:
+
+.values(): Accede solo a los datos internos de los productos.
+
+Multiplicación acumulada: Suma el resultado de precio * cantidad.
+
+
+Para qué sirve: Permite administrar bases de datos comerciales donde un objeto tiene múltiples características numéricas.
+
+5. Frecuencia de Palabras
+
+Código: Crea un diccionario a partir de una lista de palabras.
+
+Funciones/Lógica:
+
+.get(palabra, 0) + 1: Cuenta cuántas veces aparece cada palabra.
+
+
+Para qué sirve: Útil para análisis de texto, minería de datos o identificar temas recurrentes en un escrito.
+
+6. Temperaturas Semanales
+
+Código: Almacena listas (temperaturas) dentro de un diccionario (ciudades).
+
+Funciones/Lógica:
+
+.items(): Permite obtener el nombre de la ciudad y su lista de climas al mismo tiempo.
+
+max() y min(): Se aplican sobre la lista de cada ciudad.
+
+
+Para qué sirve: Para organizar datos meteorológicos y comparar el comportamiento climático entre distintas regiones.
+
+7. Notas a Letras
+
+Código: Usa tuplas como rangos de referencia (ej. "A" es 4.5).
+
+Funciones/Lógica:
+
+Ciclos anidados: Compara la nota del alumno contra cada rango de la tupla hasta encontrar el correcto.
+
+
+Para qué sirve: Para convertir escalas numéricas en categorías cualitativas (letras), facilitando la lectura de reportes académicos.
+
+8. Carrito de Compras
+
+Código: Simula una compra usando listas de diccionarios.
+
+Funciones/Lógica:
+
+Cálculo de porcentaje: Aplica descuentos matemáticos sobre la suma total de los precios.
+
+
+Para qué sirve: Es la lógica básica detrás de cualquier sistema de ventas o e-commerce.
+
+9. Agrupar por Categoría
+
+Código: Organiza una lista de productos en un diccionario de listas.
+
+Funciones/Lógica:
+
+.append(): Agrega elementos a una lista existente dentro de una categoría específica.
+
+
+Para qué sirve: Para clasificar elementos diversos en grupos lógicos, como pasillos de un supermercado o géneros musicales.
+
+10. Registro de Votos
+
+Código: Detecta ganadores y porcentajes en una lista de votos.
+
+Funciones/Lógica:
+
+Validación: Separa los votos válidos de los inválidos.
+
+max(conteo, key=...): Identifica automáticamente quién tuvo la mayor votación.
+
+
+Para qué sirve: Para automatizar sistemas de votación y auditoría de datos, garantizando precisión en los resultados finales.
